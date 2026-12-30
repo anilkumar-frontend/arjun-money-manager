@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#6d4aff">
-<meta name="description" content="Arjun Money Manager — personal income, expenses and savings tracker">
+<meta name="description" content="Arjun ❤️ Salma — Our Future Together. Dreams, savings and happiness.">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
-<title>Arjun Money Manager</title>
+<title>Arjun ❤️ Salma – Our Future Together</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="topbar">
-  <div class="brand"><div class="brand-mark">₹</div><div><h1>Arjun Money Manager</h1><p>Manage money with clarity</p></div></div>
+  <div class="brand"><div class="brand-mark">₹</div><div><h1>Arjun ❤️ Salma</h1><p>Our Future Together · Dreams • Savings • Happiness</p></div></div>
   <button id="themeBtn" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">☼</button>
 </header>
 <main>
@@ -41,20 +41,17 @@
   <div class="section-head"><div><p class="eyebrow">LATEST ACTIVITY</p><h3>Recent transactions</h3></div><button class="text-btn" data-goto="transactions">See all →</button></div>
   <div id="recentList" class="panel"></div>
 </section>
-
 <section id="transactions" class="page">
  <div class="page-title"><p class="eyebrow">MONEY MOVEMENT</p><h2>Transactions</h2><p class="sub">All your income, expenses and savings in one place.</p></div>
  <div class="filter-row"><input id="txSearch" type="search" placeholder="Search transactions"><select id="txType"><option value="all">All types</option><option value="income">Income</option><option value="expense">Expenses</option><option value="saving">Savings</option><option value="rd">RD deposits</option></select></div>
  <div id="allList" class="panel"></div>
 </section>
-
 <section id="reports" class="page">
  <div class="page-title"><p class="eyebrow">UNDERSTAND YOUR MONEY</p><h2>Reports</h2><p class="sub">Review your activity by date and period.</p></div>
  <div class="panel report-panel"><label for="reportPeriod">Report period</label><select id="reportPeriod"><option value="day">Today</option><option value="month" selected>This month</option><option value="year">This year</option><option value="all">All time</option></select><div id="reportOutput"></div></div>
  <div class="panel report-panel"><h3>Savings report</h3><p class="sub">Your savings goals and RD deposits, separately.</p><div id="savingsReportCards" class="goal-list"></div><label for="savingsReportDate">View savings on a date</label><input type="date" id="savingsReportDate"><div id="savingsDateOutput"></div><h3 class="spaced">Savings history by date</h3><div id="savingsByDate"></div></div>
  <div class="panel report-panel"><h3>Date-wise transactions</h3><label for="transactionReportDate">Choose date</label><input type="date" id="transactionReportDate"><div id="dateWiseOutput"></div></div>
 </section>
-
 <section id="settings" class="page">
  <div class="page-title"><p class="eyebrow">PREFERENCES & BACKUP</p><h2>Settings</h2><p class="sub">Manage your goals, RD targets and data.</p></div>
  <div class="panel"><div class="section-head compact"><h3>Savings goal targets</h3></div><p class="sub">Set how much you want to save for each goal.</p><div id="goalSettings"></div><button id="saveGoals" class="primary-btn full">Save goal targets</button></div>
@@ -64,14 +61,12 @@
  <div class="panel warning-panel"><h3>Important data information</h3><p class="sub">This version stores entries in this browser on this device. It does not yet sync to another phone or use Google login. Keep a backup when changing devices.</p><button id="clearBtn" class="danger-btn">Delete all data</button></div>
 </section>
 </main>
-
 <nav class="bottom-nav" aria-label="Main navigation">
  <button class="nav-item active" data-page="home"><span>⌂</span><small>Home</small></button>
  <button class="nav-item" data-page="transactions"><span>⇄</span><small>Transactions</small></button>
  <button class="nav-item" data-page="reports"><span>▥</span><small>Reports</small></button>
  <button class="nav-item" data-page="settings"><span>⚙</span><small>Settings</small></button>
 </nav>
-
 <div class="modal-backdrop" id="modalBackdrop">
  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div class="modal-head"><div><p class="eyebrow">ADD RECORD</p><h2 id="modalTitle">Add transaction</h2></div><button id="closeModal" class="icon-btn" aria-label="Close">×</button></div>
