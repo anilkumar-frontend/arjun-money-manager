@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10264f"/><stop offset="1" stop-color="#050d20"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1a8"/><stop offset=".45" stop-color="#f7c94b"/><stop offset="1" stop-color="#b87812"/></linearGradient><linearGradient id="leather" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3266a7"/><stop offset="1" stop-color="#102b59"/></linearGradient></defs>
-<rect x="12" y="12" width="488" height="488" rx="112" fill="url(#bg)" stroke="url(#gold)" stroke-width="12"/>
-<path d="M100 166a34 34 0 0 1 34-34h250a30 30 0 0 1 30 30v38H100z" fill="#e8d7a1" stroke="url(#gold)" stroke-width="9"/>
-<path d="M86 184h340a34 34 0 0 1 34 34v150a42 42 0 0 1-42 42H94a34 34 0 0 1-34-34V220a36 36 0 0 1 26-36z" fill="url(#leather)" stroke="url(#gold)" stroke-width="13"/>
-<path d="M335 245h105a35 35 0 0 1 35 35v58H335a38 38 0 0 1 0-76z" fill="#0c1b38" stroke="url(#gold)" stroke-width="10"/>
-<circle cx="367" cy="302" r="13" fill="url(#gold)"/>
-<text x="218" y="326" text-anchor="middle" font-family="Arial,sans-serif" font-size="150" font-weight="bold" fill="url(#gold)">₹</text>
-<path d="M126 420h260" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="120" fill="#6d4aff"/><path d="M145 125h245v260H145c-30 0-54-24-54-54V179c0-30 24-54 54-54z" fill="none" stroke="#fff" stroke-width="28"/><path d="M92 183h300v72H286c-35 0-63 28-63 63s28 63 63 63h106" fill="none" stroke="#fff" stroke-width="28" stroke-linejoin="round"/><circle cx="290" cy="318" r="13" fill="#fff"/><path d="M246 210c-29-16-41-38-41-62 0-35 25-58 62-58 24 0 43 10 57 28M260 145h82M260 180h82" fill="none" stroke="#fff" stroke-width="17" stroke-linecap="round"/></svg>

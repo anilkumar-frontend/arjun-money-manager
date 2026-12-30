@@ -1,88 +1,97 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#172554"><meta name="description" content="Arjun Money Manager savings and expense tracker"><link rel="manifest" href="manifest.json"><link rel="icon" href="icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icons/icon-192.png">
-<title>Arjun Money Manager — Test</title>
-<link rel="stylesheet" href="style.css"></head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#6d4aff">
+<meta name="description" content="Arjun Money Manager — personal income, expenses and savings tracker">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<title>Arjun Money Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
 <body>
-
-<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
- <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4H20v16H5.5A2.5 2.5 0 0 1 3 17.5z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 7h17v4h-5a2 2 0 0 0 0 4h5v4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="15.5" cy="13" r=".9" fill="currentColor"/></symbol>
- <symbol id="i-income" viewBox="0 0 24 24"><path d="M3 17l6-6 4 3 7-8M14 6h6v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
- <symbol id="i-expense" viewBox="0 0 24 24"><path d="M4 7h16l-1.5 13h-13zM3 4h18M9 10v6m6-6v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
- <symbol id="i-saving" viewBox="0 0 24 24"><path d="M5 9c0-2.2 3.1-4 7-4s7 1.8 7 4v7c0 2.2-3.1 4-7 4s-7-1.8-7-4zM5 9c0 2.2 3.1 4 7 4s7-1.8 7-4M12 13v7M8 4l-2-2m10 2 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
- <symbol id="i-rd" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 3v4m8-4v4M4 10h16M8 14h3m2 0h3m-8 3h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
- <symbol id="i-report" viewBox="0 0 24 24"><path d="M5 20V11h4v9M10 20V5h4v15M15 20v-8h4v8M3 20h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
- <symbol id="i-data" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
- <symbol id="i-cash" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12.5" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 9h.01M18 16h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
- <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 9h18L12 4zM5 10v8m4-8v8m6-8v8m4-8v8M3 20h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
- <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 8.8c0 5-8.8 11-8.8 11s-8.8-6-8.8-11A4.8 4.8 0 0 1 12 6.1a4.8 4.8 0 0 1 8.8 2.7z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
- <symbol id="i-car" viewBox="0 0 24 24"><path d="m5 11 2-5h10l2 5 2 2v5h-2v-2H5v2H3v-5zM7 11h10M7 14h.01M17 14h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
- <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 20 6v5c0 5-3.4 8.2-8 10-4.6-1.8-8-5-8-10V6zM8.5 12l2.2 2.2 4.8-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-</svg>
-
-<header><div class="brand-row"><svg class="brand-icon" aria-hidden="true"><use href="#i-wallet"/></svg><div><h1>Arjun Money Manager</h1><p>Test version · Income, expenses, savings and RD tracker</p></div></div></header>
+<header class="topbar">
+  <div class="brand"><div class="brand-mark">₹</div><div><h1>Arjun Money Manager</h1><p>Manage money with clarity</p></div></div>
+  <button id="themeBtn" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">☼</button>
+</header>
 <main>
-<div class="notice"><b>Important:</b> This is a test version. Your entries are saved only in this browser on this phone (local storage). It is not connected to Gmail or Firebase yet, so it will not sync to another phone. Use sample/test amounts first.</div>
-<div class="grid">
- <div class="card metric"><small class="metric-label"><svg class="metric-icon"><use href="#i-income"/></svg>Total income</small><strong id="mIncome">₹0</strong></div>
- <div class="card metric"><small class="metric-label"><svg class="metric-icon"><use href="#i-expense"/></svg>Total expenses</small><strong id="mExpense" class="red">₹0</strong></div>
- <div class="card metric"><small class="metric-label"><svg class="metric-icon"><use href="#i-saving"/></svg>Total savings & RD deposits</small><strong id="mSaved" class="green">₹0</strong></div>
- <div class="card metric"><small class="metric-label"><svg class="metric-icon"><use href="#i-wallet"/></svg>Remaining money</small><strong id="mRemaining">₹0</strong></div>
- <div class="card metric"><small class="metric-label"><svg class="metric-icon"><use href="#i-cash"/></svg>Cash balance</small><strong id="mCash">₹0</strong></div>
- <div class="card metric"><small class="metric-label"><svg class="metric-icon"><use href="#i-bank"/></svg>Bank balance</small><strong id="mBank">₹0</strong></div>
-</div>
-<nav>
-<button class="active" data-tab="income"><svg class="nav-icon"><use href="#i-income"/></svg>Income</button><button data-tab="expense"><svg class="nav-icon"><use href="#i-expense"/></svg>Expenses</button><button data-tab="saving"><svg class="nav-icon"><use href="#i-saving"/></svg>Savings</button><button data-tab="rd"><svg class="nav-icon"><use href="#i-rd"/></svg>RD deposits</button><button data-tab="reports"><svg class="nav-icon"><use href="#i-report"/></svg>Reports</button><button data-tab="savingsReport"><svg class="nav-icon"><use href="#i-saving"/></svg>Savings Report</button><button data-tab="data"><svg class="nav-icon"><use href="#i-data"/></svg>Data</button>
-</nav>
-<section id="income" class="active card">
-<h2>Add income</h2><form id="incomeForm">
-<div><label>Date</label><input type="date" id="inDate" required></div>
-<div><label>Amount (₹)</label><input type="number" id="inAmount" min="0.01" step="0.01" placeholder="e.g. 800" required></div>
-<div><label>Income source</label><input id="inSource" list="sources" placeholder="Salary / Gift / other" required><datalist id="sources"><option>Salary</option><option>Daily Wages</option><option>Business Income</option><option>Extra Income</option><option>Other Income</option></datalist></div>
-<div><label>Received into</label><select id="inAccount"><option>Cash</option><option>Bank</option></select></div>
-<div class="wide"><label>Notes</label><textarea id="inNotes" placeholder="Optional details"></textarea></div>
-<button class="primary wide">Add income</button></form><div class="list" id="incomeList"></div>
+<section id="home" class="page active">
+  <div class="welcome"><div><p class="eyebrow" id="todayLabel">YOUR MONEY OVERVIEW</p><h2>Dashboard</h2></div><span class="date-pill" id="todayDate"></span></div>
+  <div class="balance-card">
+    <div class="balance-head"><span>Total balance</span><span class="balance-icon">₹</span></div>
+    <div class="balance-value" id="mBalance">₹0</div>
+    <div class="balance-foot"><span>Income − expenses − savings</span><span id="balanceHint">All time</span></div>
+  </div>
+  <div class="metrics">
+    <article class="metric"><span class="metric-icon income-icon">↗</span><div><small>Total income</small><strong id="mIncome">₹0</strong></div></article>
+    <article class="metric"><span class="metric-icon expense-icon">↘</span><div><small>Total expenses</small><strong id="mExpense">₹0</strong></div></article>
+    <article class="metric"><span class="metric-icon saving-icon">✦</span><div><small>Total saved</small><strong id="mSaved">₹0</strong></div></article>
+    <article class="metric"><span class="metric-icon cash-icon">▣</span><div><small>Cash / Bank</small><strong id="mAccounts">₹0 / ₹0</strong></div></article>
+  </div>
+  <div class="section-head"><div><p class="eyebrow">QUICK ACTIONS</p><h3>Manage money</h3></div></div>
+  <div class="quick-actions">
+    <button class="action action-income" data-open="income"><span>＋</span><b>Add income</b></button>
+    <button class="action action-expense" data-open="expense"><span>−</span><b>Add expense</b></button>
+    <button class="action action-saving" data-open="saving"><span>✦</span><b>Add savings</b></button>
+    <button class="action action-rd" data-open="rd"><span>▦</span><b>RD deposit</b></button>
+  </div>
+  <div class="section-head"><div><p class="eyebrow">YOUR FUTURE</p><h3>Savings goals</h3></div><button class="text-btn" data-goto="settings">Manage goals →</button></div>
+  <div id="goalCards" class="goal-list"></div>
+  <div class="section-head"><div><p class="eyebrow">LATEST ACTIVITY</p><h3>Recent transactions</h3></div><button class="text-btn" data-goto="transactions">See all →</button></div>
+  <div id="recentList" class="panel"></div>
 </section>
-<section id="expense" class="card">
-<h2>Add daily expense</h2><form id="expenseForm">
-<div><label>Date</label><input type="date" id="exDate" required></div>
-<div><label>Amount (₹)</label><input type="number" id="exAmount" min="0.01" step="0.01" required placeholder="e.g. 120"></div>
-<div><label>Category</label><select id="exCategory"><option>Food & Drinks</option><option>Travel & Transport</option><option>Shopping</option><option>Mobile Recharge</option><option>Bills</option><option>Health</option><option>Family</option><option>Personal</option><option>Other</option></select></div>
-<div><label>Purpose</label><input id="exPurpose" required placeholder="What did you spend on?"></div>
-<div><label>Paid from</label><select id="exAccount"><option>Cash</option><option>Bank</option></select></div>
-<div><label>Notes</label><input id="exNotes" placeholder="Optional notes"></div>
-<button class="primary wide">Add expense</button></form><div class="list" id="expenseList"></div>
+
+<section id="transactions" class="page">
+ <div class="page-title"><p class="eyebrow">MONEY MOVEMENT</p><h2>Transactions</h2><p class="sub">All your income, expenses and savings in one place.</p></div>
+ <div class="filter-row"><input id="txSearch" type="search" placeholder="Search transactions"><select id="txType"><option value="all">All types</option><option value="income">Income</option><option value="expense">Expenses</option><option value="saving">Savings</option><option value="rd">RD deposits</option></select></div>
+ <div id="allList" class="panel"></div>
 </section>
-<section id="saving" class="card">
-<h2>Add savings</h2><div class="funds" id="fundCards"></div><form id="savingForm" style="margin-top:14px">
-<div><label>Fund</label><select id="svFund"><option>Marriage</option><option>Car</option><option>Emergency</option></select></div>
-<div><label>Amount (₹)</label><input type="number" id="svAmount" min="0.01" step="0.01" required></div>
-<div><label>Date</label><input type="date" id="svDate" required></div><div><label>Saved from</label><select id="svAccount"><option>Cash</option><option>Bank</option></select></div>
-<div class="wide"><label>Notes</label><input id="svNotes" placeholder="Optional"></div><button class="primary wide">Add to fund</button></form><div class="list" id="savingList"></div>
+
+<section id="reports" class="page">
+ <div class="page-title"><p class="eyebrow">UNDERSTAND YOUR MONEY</p><h2>Reports</h2><p class="sub">Review your activity by date and period.</p></div>
+ <div class="panel report-panel"><label for="reportPeriod">Report period</label><select id="reportPeriod"><option value="day">Today</option><option value="month" selected>This month</option><option value="year">This year</option><option value="all">All time</option></select><div id="reportOutput"></div></div>
+ <div class="panel report-panel"><h3>Savings report</h3><p class="sub">Your savings goals and RD deposits, separately.</p><div id="savingsReportCards" class="goal-list"></div><label for="savingsReportDate">View savings on a date</label><input type="date" id="savingsReportDate"><div id="savingsDateOutput"></div><h3 class="spaced">Savings history by date</h3><div id="savingsByDate"></div></div>
+ <div class="panel report-panel"><h3>Date-wise transactions</h3><label for="transactionReportDate">Choose date</label><input type="date" id="transactionReportDate"><div id="dateWiseOutput"></div></div>
 </section>
-<section id="rd" class="card">
-<h2>RD settings & deposits</h2><p class="muted">Default monthly target: ₹1,000 each. Change the target whenever needed. This tracker records deposits; it does not calculate bank interest or guarantee maturity value.</p>
-<form id="rdSettings"><div><label>1-year RD monthly target (₹)</label><input type="number" id="rd1Target" min="0" step="1" value="1000"></div><div><label>2-year RD monthly target (₹)</label><input type="number" id="rd2Target" min="0" step="1" value="1000"></div><button class="primary wide">Save RD targets</button></form>
-<form id="rdForm" style="margin-top:14px"><div><label>RD</label><select id="rdType"><option value="RD 1 Year">1 Year RD</option><option value="RD 2 Years">2 Year RD</option></select></div><div><label>Deposit amount (₹)</label><input type="number" id="rdAmount" min="0.01" step="0.01" required></div><div><label>Date</label><input type="date" id="rdDate" required></div><div><label>Paid from</label><select id="rdAccount"><option>Cash</option><option>Bank</option></select></div><button class="primary wide">Record RD deposit</button></form><div id="rdSummary" class="list"></div><div id="rdList" class="list"></div>
-</section>
-<section id="reports" class="card">
-<h2>Reports</h2><div class="row"><label>Report period</label><select id="reportPeriod" style="max-width:180px"><option value="day">Today</option><option value="month" selected>This month</option><option value="year">This year</option><option value="all">All time</option></select></div><div id="reportOutput" class="list"></div>
-<h3>Date-wise transactions</h3>
-<div><label>Choose date</label><input type="date" id="transactionReportDate"></div>
-<div id="dateWiseOutput" class="list"></div>
-</section>
-<section id="savingsReport" class="card">
-<h2>Separate savings report</h2>
-<p class="muted">Marriage, Car and Emergency savings are shown separately. Choose a date to see deposits made on that date.</p>
-<div class="funds" id="savingsReportCards"></div>
-<div style="margin-top:14px"><label>View savings for date</label><input type="date" id="savingsReportDate"></div>
-<div id="savingsDateOutput" class="list"></div>
-<h3>All savings entries by date</h3>
-<div id="savingsByDate" class="list"></div>
-</section>
-<section id="data" class="card">
-<h2>Data & backup</h2><p class="muted">Test data is stored in this browser only. Export a backup before clearing browser data or changing phones.</p><div class="row" style="flex-wrap:wrap"><button class="primary" id="exportBtn" type="button">Download backup (JSON)</button><button class="danger" id="clearBtn" type="button">Delete all test data</button></div><p class="muted" id="storageStatus"></p>
+
+<section id="settings" class="page">
+ <div class="page-title"><p class="eyebrow">PREFERENCES & BACKUP</p><h2>Settings</h2><p class="sub">Manage your goals, RD targets and data.</p></div>
+ <div class="panel"><div class="section-head compact"><h3>Savings goal targets</h3></div><p class="sub">Set how much you want to save for each goal.</p><div id="goalSettings"></div><button id="saveGoals" class="primary-btn full">Save goal targets</button></div>
+ <div class="panel"><h3>Recurring deposit targets</h3><p class="sub">This is a deposit tracker; bank interest is not calculated.</p><div class="form-grid"><div><label>1-year RD monthly target (₹)</label><input id="rd1Target" type="number" min="0"></div><div><label>2-year RD monthly target (₹)</label><input id="rd2Target" type="number" min="0"></div></div><button id="saveRdTargets" class="primary-btn full">Save RD targets</button></div>
+ <div class="panel"><h3>Appearance</h3><div class="setting-row"><span>Dark theme</span><label class="switch"><input type="checkbox" id="darkToggle"><span></span></label></div></div>
+ <div class="panel"><h3>Backup & export</h3><p class="sub">Download a backup before changing phones. CSV opens in Excel. Print report can be saved as PDF.</p><div class="button-stack"><button id="exportJson" class="secondary-btn">Download JSON backup</button><button id="importJsonBtn" class="secondary-btn">Restore JSON backup</button><input type="file" id="importJson" accept="application/json" hidden><button id="exportCsv" class="secondary-btn">Export transactions (CSV)</button><button id="printReport" class="secondary-btn">Print / Save PDF</button></div><p id="storageStatus" class="tiny"></p></div>
+ <div class="panel warning-panel"><h3>Important data information</h3><p class="sub">This version stores entries in this browser on this device. It does not yet sync to another phone or use Google login. Keep a backup when changing devices.</p><button id="clearBtn" class="danger-btn">Delete all data</button></div>
 </section>
 </main>
-<script src="script.js"></script><script>if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(()=>{}));}</script></body></html>
+
+<nav class="bottom-nav" aria-label="Main navigation">
+ <button class="nav-item active" data-page="home"><span>⌂</span><small>Home</small></button>
+ <button class="nav-item" data-page="transactions"><span>⇄</span><small>Transactions</small></button>
+ <button class="nav-item" data-page="reports"><span>▥</span><small>Reports</small></button>
+ <button class="nav-item" data-page="settings"><span>⚙</span><small>Settings</small></button>
+</nav>
+
+<div class="modal-backdrop" id="modalBackdrop">
+ <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-head"><div><p class="eyebrow">ADD RECORD</p><h2 id="modalTitle">Add transaction</h2></div><button id="closeModal" class="icon-btn" aria-label="Close">×</button></div>
+  <form id="txForm">
+   <input type="hidden" id="formType">
+   <div class="form-grid">
+    <div><label for="formDate">Date</label><input type="date" id="formDate" required></div>
+    <div><label for="formAmount">Amount (₹)</label><input type="number" id="formAmount" min="0.01" step="0.01" placeholder="0.00" required></div>
+    <div id="sourceField"><label for="formSource">Income source</label><input id="formSource" placeholder="Salary / Other"></div>
+    <div id="categoryField"><label for="formCategory">Expense category</label><select id="formCategory"><option>Food & Drinks</option><option>Travel & Transport</option><option>Shopping</option><option>Mobile Recharge</option><option>Bills</option><option>Health</option><option>Family</option><option>Personal</option><option>Other</option></select></div>
+    <div id="purposeField"><label for="formPurpose">Purpose</label><input id="formPurpose" placeholder="What was it for?"></div>
+    <div id="fundField"><label for="formFund">Savings goal</label><select id="formFund"><option>Marriage</option><option>Car</option><option>Emergency</option><option>Personal</option></select></div>
+    <div id="rdField"><label for="formRd">RD type</label><select id="formRd"><option value="RD 1 Year">1 Year RD</option><option value="RD 2 Years">2 Years RD</option></select></div>
+    <div><label for="formAccount">Account</label><select id="formAccount"><option>Cash</option><option>Bank</option></select></div>
+    <div class="full"><label for="formNotes">Notes (optional)</label><input id="formNotes" placeholder="Add a note"></div>
+   </div>
+   <button class="primary-btn full" type="submit" id="submitTx">Save transaction</button>
+  </form>
+ </div>
+</div>
+<script src="script.js"></script>
+<script>if('serviceWorker' in navigator && location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));}</script>
+</body></html>

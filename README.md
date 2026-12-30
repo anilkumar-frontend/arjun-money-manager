@@ -1,21 +1,17 @@
-# Arjun Money Manager
-
-A mobile-friendly personal income, expense, savings and RD tracker.
+# Arjun Money Manager — Simple & Clean Purple
 
 ## Files
-- `index.html` — page structure
-- `style.css` — layout and styling
-- `script.js` — tracker logic and local browser storage
-- `manifest.json` — installable PWA metadata
-- `service-worker.js` — offline app caching
+- `index.html` — app layout
+- `style.css` — responsive purple design and dark theme
+- `script.js` — income, expenses, savings goals, RD, reports and backup
+- `manifest.json` / `service-worker.js` — PWA install and offline cache
 - `icons/` — app icons
 
-## GitHub upload
-Upload the complete contents of this folder to the root of a GitHub repository.
+## Deploy to GitHub Pages
+Upload the contents of this folder to the root of `anilkumar-frontend/arjun-money-manager`, replacing the existing files. Keep the repository's `icons` folder if it contains other assets; this ZIP includes its own icon files.
 
-## Important current limitations
-- This is still a local browser test version. Data is stored in this browser on this device.
-- Google sign-in, Firebase cloud sync and automatic Google Sheets sync are NOT configured.
-- Use the Data tab to export a JSON backup before clearing browser data or changing devices.
-- The current app supports the existing tracker features; it does not yet generate a true `.xlsx` workbook.
-- For PWA installation, deploy over HTTPS (GitHub Pages provides HTTPS).
+## Data safety
+The app deliberately keeps the existing localStorage key `arjun_money_manager_test_v1` and the existing transaction structure so data already saved in this browser can continue to load. Back up your data before replacing files.
+
+## Current limitations
+Data is stored only in the current browser/device. Google sign-in and cloud sync are not configured. CSV export opens in Excel; PDF export is available through Print / Save PDF. CSV is not a native `.xlsx` workbook.
