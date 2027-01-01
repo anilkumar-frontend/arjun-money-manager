@@ -21,17 +21,18 @@
  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 20 6v5c0 5-3.4 8.2-8 10-4.6-1.8-8-5-8-10V6zM8.5 12l2.2 2.2 4.8-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
-<header><div class="brand-row"><svg class="brand-icon" aria-hidden="true"><use href="#i-wallet"/></svg><div><h1>Arjun Money Manager</h1><p>Premium savings & expense dashboard</p></div></div></header>
+<header><div class="brand-row"><svg class="brand-icon" aria-hidden="true"><use href="#i-wallet"/></svg><div><h1>Arjun ♥ Salma</h1><p>Our Future Together — Dreams • Savings • Happiness ♡</p></div></div></header>
 <main>
-<div class="notice"><b>Important:</b> This is a test version. Your entries are saved only in this browser on this phone (local storage). It is not connected to Gmail or Firebase yet, so it will not sync to another phone. Use sample/test amounts first.</div>
+<div class="notice"><b>Note:</b> Data is saved on this device for now. Gmail login and cloud sync need your Firebase project setup; they are not active yet.</div>
 <div class="grid">
- <div class="card metric"><small class="metric-label"><svg class="metric-icon"><use href="#i-income"/></svg>Total income</small><strong id="mIncome">₹0</strong></div>
- <div class="card metric"><small class="metric-label"><svg class="metric-icon"><use href="#i-expense"/></svg>Total expenses</small><strong id="mExpense" class="red">₹0</strong></div>
- <div class="card metric"><small class="metric-label"><svg class="metric-icon"><use href="#i-saving"/></svg>Total savings & RD deposits</small><strong id="mSaved" class="green">₹0</strong></div>
- <div class="card metric"><small class="metric-label"><svg class="metric-icon"><use href="#i-wallet"/></svg>Remaining money</small><strong id="mRemaining">₹0</strong></div>
- <div class="card metric"><small class="metric-label"><svg class="metric-icon"><use href="#i-cash"/></svg>Cash balance</small><strong id="mCash">₹0</strong></div>
- <div class="card metric"><small class="metric-label"><svg class="metric-icon"><use href="#i-bank"/></svg>Bank balance</small><strong id="mBank">₹0</strong></div>
+ <div class="card metric"><small>Total income</small><strong id="mIncome">₹0</strong></div>
+ <div class="card metric"><small>Total expenses</small><strong id="mExpense" class="red">₹0</strong></div>
+ <div class="card metric"><small>Savings + RD</small><strong id="mSaved">₹0</strong></div>
+ <div class="card metric"><small>Remaining money</small><strong id="mRemaining">₹0</strong></div>
+ <div class="card metric"><small>Cash balance</small><strong id="mCash">₹0</strong></div>
+ <div class="card metric"><small>Bank balance</small><strong id="mBank">₹0</strong></div>
 </div>
+<div class="card" style="margin-top:12px"><h2>🎯 My Savings Goals</h2><div class="funds" id="fundCards"></div></div>
 <nav>
 <button class="active" data-tab="income"><svg class="nav-icon"><use href="#i-income"/></svg>Income</button><button data-tab="expense"><svg class="nav-icon"><use href="#i-expense"/></svg>Expenses</button><button data-tab="saving"><svg class="nav-icon"><use href="#i-saving"/></svg>Savings</button><button data-tab="rd"><svg class="nav-icon"><use href="#i-rd"/></svg>RD deposits</button><button data-tab="reports"><svg class="nav-icon"><use href="#i-report"/></svg>Reports</button><button data-tab="savingsReport"><svg class="nav-icon"><use href="#i-saving"/></svg>Savings Report</button><button data-tab="data"><svg class="nav-icon"><use href="#i-data"/></svg>Data</button>
 </nav>
@@ -55,8 +56,8 @@
 <button class="primary wide">Add expense</button></form><div class="list" id="expenseList"></div>
 </section>
 <section id="saving" class="card">
-<h2>Add savings</h2><div class="funds" id="fundCards"></div><form id="savingForm" style="margin-top:14px">
-<div><label>Fund</label><select id="svFund"><option>Marriage</option><option>Car</option><option>Emergency</option></select></div>
+<h2>Add savings</h2><div class="funds" id="savingFundCards"></div><form id="savingForm" style="margin-top:14px">
+<div><label>Fund</label><select id="svFund"><option>Marriage</option><option>Car</option><option>Emergency</option><option>Personal</option></select></div>
 <div><label>Amount (₹)</label><input type="number" id="svAmount" min="0.01" step="0.01" required></div>
 <div><label>Date</label><input type="date" id="svDate" required></div><div><label>Saved from</label><select id="svAccount"><option>Cash</option><option>Bank</option></select></div>
 <div class="wide"><label>Notes</label><input id="svNotes" placeholder="Optional"></div><button class="primary wide">Add to fund</button></form><div class="list" id="savingList"></div>
@@ -82,7 +83,7 @@
 <div id="savingsByDate" class="list"></div>
 </section>
 <section id="data" class="card">
-<h2>Data & backup</h2><p class="muted">Test data is stored in this browser only. Export a backup before clearing browser data or changing phones.</p><div class="row" style="flex-wrap:wrap"><button class="primary" id="exportBtn" type="button">Download backup (JSON)</button><button class="danger" id="clearBtn" type="button">Delete all test data</button></div><p class="muted" id="storageStatus"></p>
+<h2>Data & backup</h2><p class="muted">Export a backup or restore a previous JSON backup. Keep a copy before changing phones.</p><div class="row" style="flex-wrap:wrap"><button class="primary" id="exportBtn" type="button">Export Data</button><label class="primary" style="padding:11px 14px;border-radius:12px;cursor:pointer">Import Data<input id="importFile" type="file" accept="application/json,.json" style="display:none"></label><button class="danger" id="clearBtn" type="button">Delete all data</button></div><p class="muted" id="storageStatus"></p>
 </section>
 </main>
 <script src="script.js"></script><script>if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(()=>{}));}</script></body></html>

@@ -1,17 +1,17 @@
-# Arjun Money Manager — Simple & Clean Purple
+# Arjun ♥ Salma Money Manager
 
-## Files
-- `index.html` — app layout
-- `style.css` — responsive purple design and dark theme
-- `script.js` — income, expenses, savings goals, RD, reports and backup
-- `manifest.json` / `service-worker.js` — PWA install and offline cache
-- `icons/` — app icons
+Love-theme responsive personal finance tracker (static/PWA).
 
-## Deploy to GitHub Pages
-Upload the contents of this folder to the root of `anilkumar-frontend/arjun-money-manager`, replacing the existing files. Keep the repository's `icons` folder if it contains other assets; this ZIP includes its own icon files.
+## Working features
+- Income, expenses, savings funds and recurring-deposit entry tracking
+- Cash and bank balances, dashboard totals and goal progress cards
+- Transaction lists with delete controls
+- Period reports, date-wise transaction reports and savings reports
+- JSON export and JSON backup import
+- Offline-capable PWA shell and mobile install manifest
 
-## Data safety
-The app deliberately keeps the existing localStorage key `arjun_money_manager_test_v1` and the existing transaction structure so data already saved in this browser can continue to load. Back up your data before replacing files.
+## Storage and cloud login
+This build stores records in the browser's local storage on the current device. Google/Gmail authentication and Firebase cloud sync are **not configured**. To enable secure cross-device sync, connect the Firebase project, enable Google sign-in, configure the authorized GitHub Pages domain, and add Firestore rules scoped to the signed-in user's UID. Do not publish service-account credentials.
 
-## Current limitations
-Data is stored only in the current browser/device. Google sign-in and cloud sync are not configured. CSV export opens in Excel; PDF export is available through Print / Save PDF. CSV is not a native `.xlsx` workbook.
+## Publish
+Upload the contents of this folder to the existing GitHub repository (keep `index.html`, `style.css`, `script.js`, `manifest.json`, `service-worker.js`, and `icons/` in the repository root).
